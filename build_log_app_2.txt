@@ -1,0 +1,11 @@
+  Geri yüklenecek projeler belirleniyor...
+  C:\Users\SALİH\OneDrive\Desktop\NTP ODEV 9\src\Chatbot.Application\Chatbot.Application.csproj geri yüklendi (257 ms içinde).
+  Geri yükleme için 2 proje içinden 1 tanesi güncel.
+  Chatbot.Domain -> C:\Users\SALİH\OneDrive\Desktop\NTP ODEV 9\src\Chatbot.Domain\bin\Debug\net8.0\Chatbot.Domain.dll
+  Chatbot.Application -> C:\Users\SALİH\OneDrive\Desktop\NTP ODEV 9\src\Chatbot.Application\bin\Debug\net8.0\Chatbot.Application.dll
+
+Oluşturma başarılı oldu.
+    0 Uyarı
+    0 Hata
+
+Geçen Süre 00:00:01.72

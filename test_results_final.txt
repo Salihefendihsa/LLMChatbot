@@ -1,0 +1,17 @@
+  Geri yüklenecek projeler belirleniyor...
+C:\Users\SALİH\OneDrive\Desktop\NTP ODEV 9\src\Chatbot.Infrastructure\Chatbot.Infrastructure.csproj : warning NU1903: 'System.Text.Json' 8.0.0 paketinde önem derecesi yüksek olan bilinen bir https://github.com/advisories/GHSA-8g4q-xg66-9fp4 güvenlik açığı var [C:\Users\SALİH\OneDrive\Desktop\NTP ODEV 9\tests\Chatbot.Tests\Chatbot.Tests.csproj]
+C:\Users\SALİH\OneDrive\Desktop\NTP ODEV 9\src\Chatbot.Infrastructure\Chatbot.Infrastructure.csproj : warning NU1903: 'System.Text.Json' 8.0.0 paketinde önem derecesi yüksek olan bilinen bir https://github.com/advisories/GHSA-hh2w-p6rv-4g7w güvenlik açığı var [C:\Users\SALİH\OneDrive\Desktop\NTP ODEV 9\tests\Chatbot.Tests\Chatbot.Tests.csproj]
+  Geri yükleme için tüm projeler güncel.
+C:\Users\SALİH\OneDrive\Desktop\NTP ODEV 9\src\Chatbot.Infrastructure\Chatbot.Infrastructure.csproj : warning NU1903: 'System.Text.Json' 8.0.0 paketinde önem derecesi yüksek olan bilinen bir https://github.com/advisories/GHSA-8g4q-xg66-9fp4 güvenlik açığı var
+C:\Users\SALİH\OneDrive\Desktop\NTP ODEV 9\src\Chatbot.Infrastructure\Chatbot.Infrastructure.csproj : warning NU1903: 'System.Text.Json' 8.0.0 paketinde önem derecesi yüksek olan bilinen bir https://github.com/advisories/GHSA-hh2w-p6rv-4g7w güvenlik açığı var
+  Chatbot.Domain -> C:\Users\SALİH\OneDrive\Desktop\NTP ODEV 9\src\Chatbot.Domain\bin\Debug\net8.0\Chatbot.Domain.dll
+  Chatbot.Application -> C:\Users\SALİH\OneDrive\Desktop\NTP ODEV 9\src\Chatbot.Application\bin\Debug\net8.0\Chatbot.Application.dll
+  Chatbot.Infrastructure -> C:\Users\SALİH\OneDrive\Desktop\NTP ODEV 9\src\Chatbot.Infrastructure\bin\Debug\net8.0\Chatbot.Infrastructure.dll
+  Chatbot.Tests -> C:\Users\SALİH\OneDrive\Desktop\NTP ODEV 9\tests\Chatbot.Tests\bin\Debug\net8.0\Chatbot.Tests.dll
+C:\Users\SALİH\OneDrive\Desktop\NTP ODEV 9\tests\Chatbot.Tests\bin\Debug\net8.0\Chatbot.Tests.dll (.NETCoreApp,Version=v8.0) için test çalıştırması
+VSTest sürümü 17.14.1 (x64)
+
+Test yürütmesi başlatılıyor, lütfen bekleyin...
+Toplam 1 test dosyası belirtilen desenle eşleşti.
+
+Başarılı!  - Başarısız:     0, Başarılı:    42, Atlanan:     0, Toplam:    42, Süre: 93 ms - Chatbot.Tests.dll (net8.0)

@@ -1,0 +1,14 @@
+  Geri yüklenecek projeler belirleniyor...
+  Geri yükleme için tüm projeler güncel.
+  Chatbot.Domain -> C:\Users\SALİH\OneDrive\Desktop\NTP ODEV 9\src\Chatbot.Domain\bin\Debug\net8.0\Chatbot.Domain.dll
+C:\Users\SALİH\OneDrive\Desktop\NTP ODEV 9\src\Chatbot.Application\Services\ChatService.cs(16,28): error CS0234: 'Options' tür veya ad alanı adı 'Microsoft.Extensions' ad alanında yok (bir derleme başvurunuz mu eksik?) [C:\Users\SALİH\OneDrive\Desktop\NTP ODEV 9\src\Chatbot.Application\Chatbot.Application.csproj]
+C:\Users\SALİH\OneDrive\Desktop\NTP ODEV 9\src\Chatbot.Application\Services\ChatService.cs(40,9): error CS0246: 'IOptions<>' türü veya ad alanı adı bulunamadı (bir using yönergeniz veya derleme başvurunuz mu eksik?) [C:\Users\SALİH\OneDrive\Desktop\NTP ODEV 9\src\Chatbot.Application\Chatbot.Application.csproj]
+
+Oluşturma BAŞARISIZ OLDU.
+
+C:\Users\SALİH\OneDrive\Desktop\NTP ODEV 9\src\Chatbot.Application\Services\ChatService.cs(16,28): error CS0234: 'Options' tür veya ad alanı adı 'Microsoft.Extensions' ad alanında yok (bir derleme başvurunuz mu eksik?) [C:\Users\SALİH\OneDrive\Desktop\NTP ODEV 9\src\Chatbot.Application\Chatbot.Application.csproj]
+C:\Users\SALİH\OneDrive\Desktop\NTP ODEV 9\src\Chatbot.Application\Services\ChatService.cs(40,9): error CS0246: 'IOptions<>' türü veya ad alanı adı bulunamadı (bir using yönergeniz veya derleme başvurunuz mu eksik?) [C:\Users\SALİH\OneDrive\Desktop\NTP ODEV 9\src\Chatbot.Application\Chatbot.Application.csproj]
+    0 Uyarı
+    2 Hata
+
+Geçen Süre 00:00:01.44
